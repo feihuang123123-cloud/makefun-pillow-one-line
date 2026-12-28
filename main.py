@@ -1,2 +1,1 @@
-print("I signed up to support one head, not host your 2 a.m. existential crisis, drool, and phone-light.")
-
+print("Snooze, you cowardly little trumpet: my dreams were just getting to the good part.")
