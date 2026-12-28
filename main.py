@@ -1,1 +1,1 @@
-print("Snooze, you cowardly little trumpet: my dreams were just getting to the good part.")
+print("抱歉迟到了——我的雨伞（umbrella）非要先跟大雨开个会，才肯带我出门。")
